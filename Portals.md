@@ -1,4 +1,4 @@
-Portals are used when using the pre-calculated backgrounds export option.
+Portals are used when enabling the pre-calculated backgrounds export option.
 
 ![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/portals.jpg)  
 ![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/precalc.gif)  
