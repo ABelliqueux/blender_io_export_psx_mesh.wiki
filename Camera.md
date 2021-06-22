@@ -45,4 +45,6 @@ You can use the `isDefault` flag on a cam even if it's part of a pathCam. Invers
 * Camera on rail with actor pointing : Same as above, except the camera "waits" for the actor, ala "Crash Bandicoot" side levels.  
 ![Actor follow](https://wiki.arthus.net/assets/cam/follow.gif)
 
+# Changing the camera mode
+
 Setting the camera mode happens in code right now. See 3dcam's `camera.h`, [l.6 to 12](https://github.com/ABelliqueux/3dcam-headers/blob/master/camera.h#L6) and `main.c`, [l.116.](https://github.com/ABelliqueux/3dcam-headers/blob/master/main.c#L116)
