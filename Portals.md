@@ -1,7 +1,7 @@
 Portals are used when enabling the pre-calculated backgrounds export option.
 
-![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/portals.jpg)  
-![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/precalc.gif)  
+![](https://wiki.arthus.net/assets/portals.jpg)  
+![](https://wiki.arthus.net/assets/precalc.gif)  
 Their purpose is to determine when to switch the camera angle / background depending on the actor's world position.
 
 They should be a quad plane perpendicular to the ground plane. 
