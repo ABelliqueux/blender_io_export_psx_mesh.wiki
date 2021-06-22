@@ -24,7 +24,7 @@ You can set multiple [cameras](https://github.com/ABelliqueux/blender_io_export_
 
 ### Camera modes
 
-A few different camera modes [are available.](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Camera-Modes)  
+A few different camera modes [are available.](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Camera)  
 ![](https://wiki.arthus.net/assets/demo.gif)
 
 ## Animation
