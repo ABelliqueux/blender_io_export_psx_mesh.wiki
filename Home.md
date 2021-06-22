@@ -20,7 +20,7 @@ in-game.
 
 ## Camera
 
-You can set multiple cameras in your scene to use either as different camera angles you can switch between, or have the camera position interpolate between.
+You can set multiple [cameras](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Camera) in your scene to use either as different camera angles you can switch between, or have the camera position interpolate between.
 
 ### Camera modes
 
