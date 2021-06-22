@@ -25,19 +25,19 @@ You can set multiple [cameras](https://github.com/ABelliqueux/blender_io_export_
 ### Camera modes
 
 A few different camera modes [are available.](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Camera-Modes)  
-![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/demo.gif)
+![](https://wiki.arthus.net/assets/demo.gif)
 
 ## Animation
 
 The engine supports vertex animation. You can use shape keys or use a rigging/IK setup. Just know that your animation will be converted to keyframes, i.e : Your armature won't be retained in the engine.
 
-![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/vertexanim.gif)
+![](https://wiki.arthus.net/assets/vertexanim.gif)
 
 ## Rendering
 
 There is an option to use pre-rendered backgrounds, ala Resident Evil/Parasite Eve. 
 
-![](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/precalc.gif)
+![](https://wiki.arthus.net/assets/precalc.gif)
 
 ## Flags
 
