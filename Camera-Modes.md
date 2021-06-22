@@ -1,7 +1,21 @@
 # Camera setup
 
+## Default camera
+
+The `isDefault` flag can be set to any camera. This will define the initial position and orientation of the camera.
+
 ## Campath
 
+You can create a trajectory for your camera by placing several camera objects in the scene with this their name beginning with `camPath`.
+You can set their order by appending it to the name of the camera object :
+
+```
+camPath.001
+camPath.002
+camPath.003
+camPath.004
+```
+You can use the `isDefault` flag on a cam even if it's part of a pathCam. Inversely, you can use the `exclude` flag on any camera to remove it from the camera trajectory.
 
 ## Camera modes
  
@@ -15,3 +29,5 @@
 ![Actor tracking](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/cam/campath.gif)
 * Camera on rail with actor pointing : Same as above, except the camera "waits" for the actor, ala "Crash Bandicoot" side levels.  
 ![Actor tracking](https://raw.githubusercontent.com/ABelliqueux/blender_io_export_psx_mesh/main/gif/cam/follow.gif)
+
+Setting the camera mode happens in code right now. See 3dcam's `camera.h`, [l.6 to 12](https://github.com/ABelliqueux/3dcam-headers/blob/master/camera.h#L6) and `main.c`, [l.116.](https://github.com/ABelliqueux/3dcam-headers/blob/master/main.c#L116)
