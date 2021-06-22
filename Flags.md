@@ -53,5 +53,5 @@ Remember this is WIP, so these might change !
 
 <table>
 <tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr> 
-<tr><td>isPortal </td><td>          0        </td><td>      boolean      </td><td>Is a <a href="">portal object.</a></td></tr>
+<tr><td>isPortal </td><td>          0        </td><td>      boolean      </td><td>Is a <a href="https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Portals">portal object.</a></td></tr>
 </table>
