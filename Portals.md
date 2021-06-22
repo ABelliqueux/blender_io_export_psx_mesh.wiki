@@ -8,7 +8,7 @@ They should be a quad plane perpendicular to the ground plane.
 
 The way it works is :
 
- * Only keep the two closest portals.
+ * Only keep the two portals closest to the camera in world space coordinates.
  * Determine which is on the left of the screen and which is on the right.
  * Check whether the actor is in the screen space delimited by each of the planes.
  * If so, and in left plane, switch to previous camera, else switch to next camera.
