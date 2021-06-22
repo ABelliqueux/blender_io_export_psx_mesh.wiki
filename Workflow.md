@@ -1,3 +1,15 @@
+# A few tips
+
+1. You need to save your blender file before using the exporter.
+
+2. Your blender scene should at the minimum contain :
+
+ * A camera with the `isDefault` flag set
+ * An object with the `isActor` flag set
+ * An object with the `isLevel` flag set, preferably residing under your actor on the Up axis.
+
+It should export fine if you forget one of those but it will default to the first object found and might lead to unexpected results !
+
 **Warning : These instructions are obsolete.**
 
 # Steps to convert your mesh
