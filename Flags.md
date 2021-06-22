@@ -1,0 +1,57 @@
+# Available Flags
+
+Remember this is WIP, so these might change !
+
+## Objects flags
+
+### Physics
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
+<tr><td>isRigidBody   </td><td>          0        </td><td>      boolean      </td><td>Object can collide with actor.</td></tr>
+<tr><td>isStaticBody  </td><td>          0        </td><td>      boolean      </td><td>Object does not collide with actor.</td></tr>
+<tr><td>isLevel       </td><td>          0        </td><td>      boolean      </td><td>Designate the level planes. Used for BSP.</td></tr>
+<tr><td>mass          </td><td>          1        </td><td>      integer      </td><td>Object's mass</td></tr>
+<tr><td>restitution   </td><td>          0        </td><td>      integer      </td><td>Object's restitution</td></tr>
+</table>
+
+### Animation
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
+<tr><td>isAnim        </td><td>          0        </td><td>      boolean      </td><td>Use object's animation data. Use more memory, less cpu </td></tr>
+<tr><td>lerp          </td><td>          0        </td><td>      boolean      </td><td>Use lerp for animating. Only keyframes are exported, lerping is done in real time. Less memory, more cpu </td></tr>
+</table>
+
+### Effects
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
+<tr><td>isPrism       </td><td>          0        </td><td>      boolean      </td><td>Uses current frame buffer as texture, resulting in a <a href="https://wiki.arthus.net/?tr2_not_shaders">pseudo-transparency effect</a>.</td></tr>
+<tr><td>isSprite      </td><td>          0        </td><td>      boolean      </td>Objet will always face camera<td></td></tr>
+</table>
+
+### Engine
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
+<tr><td>isProp        </td><td>          0        </td><td>      boolean      </td><td>Object is moveable and is not actor</td></tr>
+<tr><td>isActor       </td><td>          0        </td><td>      boolean      </td><td>Object is the actor or player. Camera will follow it.</td></tr>
+<tr><td>isBG          </td><td>          0        </td><td>      boolean      </td><td>If set, will be rendered as pre-calculated.</td></tr>
+</table>
+
+
+## Camera flags
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr> 
+<tr><td>exclude       </td><td>          0        </td><td>      boolean      </td><td>Exclude camera from camera path.</td></tr>
+<tr><td>isDefault     </td><td>          0        </td><td>      boolean      </td><td>Use as default camera.</td></tr>
+</table>
+
+## Other
+
+<table>
+<tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr> 
+<tr><td>isPortal </td><td>          0        </td><td>      boolean      </td><td>Is a <a href="">portal object.</a></td></tr>
+</table>
