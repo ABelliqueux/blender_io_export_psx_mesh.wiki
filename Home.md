@@ -48,4 +48,5 @@ There is an option to use pre-rendered backgrounds, ala Resident Evil/Parasite E
 ## Flags
 
 The exporter uses flags you'll have to set in the object's data Custom Properties tab.
+![Flags](https://wiki.arthus.net/assets/flags.jpg)
 See the [dedicated sections](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Flags) for a list of available flags.
