@@ -15,8 +15,14 @@ There is an option to use a custom folder when exporting.
 ## Lightsources
 
 So far, you can use 3 directional, colored light sources. The direction, color and intensity will be used by the game engine. 
-The position of the light source is irrelevant here. Set your light sources as "Sun" in order to get a sense of what the lighting will be
-in-game.
+The position of the light source is irrelevant here.  
+Set your light sources as "Sun" in order to get a sense of what the lighting will be in-game.
+
+## Horizon color
+
+The PSX far color will be set according to the Horizon color set in the World tab.
+
+![Horizon color](https://wiki.arthus.net/assets/horizon_color.jpg)
 
 ## Camera
 
