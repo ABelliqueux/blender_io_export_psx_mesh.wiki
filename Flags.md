@@ -1,6 +1,10 @@
 # Available Flags
 
-Remember this is WIP, so these might change !
+**Remember this is WIP, so these might change !**
+
+Flags are set in the 'Data' tab of the blender objects.  
+
+![Flags](https://wiki.arthus.net/assets/flags.jpg)
 
 ## Objects flags
 
