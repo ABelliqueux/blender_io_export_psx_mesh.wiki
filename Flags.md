@@ -13,8 +13,9 @@ Flags are set in the 'Data' tab of the blender objects.
 <table>
 <tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
 <tr><td>isRigidBody   </td><td>          0        </td><td>      boolean      </td><td>Object can collide with actor.</td></tr>
+<tr><td>isRound  </td><td>          0        </td><td>      boolean      </td><td>Object should roll when pushed.</td></tr>
 <tr><td>isStaticBody  </td><td>          0        </td><td>      boolean      </td><td>Object does not collide with actor.</td></tr>
-<tr><td>isLevel       </td><td>          0        </td><td>      boolean      </td><td>Designate the level planes. Used for BSP.</td></tr>
+<tr><td>isLevel       </td><td>          0        </td><td>      boolean      </td><td>Designate the level planes. Used for BSP and collisions.</td></tr>
 <tr><td>mass          </td><td>          1        </td><td>      integer      </td><td>Object's mass</td></tr>
 <tr><td>restitution   </td><td>          0        </td><td>      integer      </td><td>Object's restitution</td></tr>
 </table>
@@ -39,7 +40,7 @@ Flags are set in the 'Data' tab of the blender objects.
 
 <table>
 <tr><th>Flag</th><th>Default value</th><th>Value type</th><th>Desc.</th></tr>
-<tr><td>isProp        </td><td>          0        </td><td>      boolean      </td><td>Object is moveable and is not actor</td></tr>
+<tr><td>isProp        </td><td>          0        </td><td>      boolean      </td><td>Object is moveable/pushable and is not actor. This is used for BSP.</td></tr>
 <tr><td>isActor       </td><td>          0        </td><td>      boolean      </td><td>Object is the actor or player. Camera will follow it.</td></tr>
 <tr><td>isBG          </td><td>          0        </td><td>      boolean      </td><td>If set, will be rendered as pre-calculated.</td></tr>
 </table>
