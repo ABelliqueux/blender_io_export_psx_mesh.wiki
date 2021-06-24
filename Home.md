@@ -18,9 +18,9 @@ So far, you can use 3 directional, colored light sources. The direction, color a
 The position of the light source is irrelevant here.  
 Set your light sources as "Sun" in order to get a sense of what the lighting will be in-game.
 
-## Horizon color
+## Horizon & Ambient color
 
-The PSX far color will be set according to the Horizon color set in the World tab.
+The PSX far color will be set according to the Horizon color set in the World tab, and the back color will use the Ambient color.
 
 ![Horizon color](https://wiki.arthus.net/assets/horizon_color.jpg)
 
