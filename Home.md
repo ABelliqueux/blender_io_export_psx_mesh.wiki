@@ -20,7 +20,7 @@ Set your light sources as "Sun" in order to get a sense of what the lighting wil
 
 ## Horizon & Ambient color
 
-The PSX far color will be set according to the Horizon color set in the World tab, and the back color will use the Ambient color.
+The PSX far and back color will be set according to the Blender Horizon and Ambient color parameters.
 
 ![Horizon color](https://wiki.arthus.net/assets/horizon_color.jpg)
 
