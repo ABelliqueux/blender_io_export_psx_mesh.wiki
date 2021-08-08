@@ -2,9 +2,11 @@
 
 **Remember this is WIP, so these might change !**
 
-Flags are set in the 'Data' tab of the blender objects.  
+Flags are custom properties set in the 'Data' tab of the blender objects.  
 
 ![Flags](https://wiki.arthus.net/assets/flags.jpg)
+
+A [small blender addon](https://github.com/ABelliqueux/blender_io_export_psx_mesh/blob/main/copy_custom_prop.py) is provided that facilitates copying [flags](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Flags) between several objects in your scene.
 
 ## Objects flags
 
@@ -16,6 +18,7 @@ Flags are set in the 'Data' tab of the blender objects.
 <tr><td>isRound  </td><td>          0        </td><td>      boolean      </td><td>Object should roll when pushed.</td></tr>
 <tr><td>isStaticBody  </td><td>          0        </td><td>      boolean      </td><td>Object does not collide with actor.</td></tr>
 <tr><td>isLevel       </td><td>          0        </td><td>      boolean      </td><td>Designate the level planes. Used for BSP and collisions.</td></tr>
+<tr><td>isWall       </td><td>          0        </td><td>      boolean      </td><td>Designate the level walls. Used for collisions.</td></tr>
 <tr><td>mass          </td><td>          1        </td><td>      integer      </td><td>Object's mass</td></tr>
 <tr><td>restitution   </td><td>          0        </td><td>      integer      </td><td>Object's restitution</td></tr>
 </table>
