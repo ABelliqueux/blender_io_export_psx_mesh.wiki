@@ -33,13 +33,13 @@ You can set multiple [cameras](https://github.com/ABelliqueux/blender_io_export_
 ### Camera modes
 
 A few different camera modes [are available.](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Camera)  
-![](https://wiki.arthus.net/assets/demo.gif)
+![Camera modes](https://wiki.arthus.net/assets/demo.gif)
 
 ## Animation
 
-The engine supports vertex animation. You can use shape keys or use a rigging/IK setup. Just know that your animation will be converted to keyframes, i.e : Your armature won't be retained in the engine.
+The engine supports [vertex animation](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/vertex_animation). 
 
-![](https://wiki.arthus.net/assets/vertexanim.gif)
+![Vertex anim](https://wiki.arthus.net/assets/vertexanim.gif)
 
 ## Rendering
 
