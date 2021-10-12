@@ -13,5 +13,5 @@
 | XA mode | Integer | XA sector size : 0 = 2352, 1=2336, defaults to 1. |
 | mkpsxiso config folder | String | This should point to a directory containing a [mkpsxiso xml config file](https://github.com/Lameguy64/mkpsxiso/blob/master/examples/example.xml). Defaults to `./config/`|
 | Compress animation data | Boolean | Use delta compression for vertex coordinates. |
-| Mix overlapping LNA tracks | Boolean | If enabled, the resulting [animation](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/vertex_animation) will be an interpolation between the overlapping nla tracks. |
+| Mix overlapping LNA tracks | Boolean | If enabled, the resulting [animation](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Vertex-animation) will be an interpolation between the overlapping nla tracks. |
 

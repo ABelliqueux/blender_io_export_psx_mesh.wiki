@@ -37,7 +37,7 @@ A few different camera modes [are available.](https://github.com/ABelliqueux/ble
 
 ## Animation
 
-The engine supports [vertex animation](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/vertex_animation). 
+The engine supports [vertex animation](https://github.com/ABelliqueux/blender_io_export_psx_mesh/wiki/Vertex-animation). 
 
 ![Vertex anim](https://wiki.arthus.net/assets/vertexanim.gif)
 
