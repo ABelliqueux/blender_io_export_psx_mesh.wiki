@@ -9,13 +9,22 @@ You'll have to manually rename the files in `levels` and in the engine's sources
 # Default tree
 ```
 .
+├── your_files...
+├── common.mk
 ├── custom_types.h
+├── config
+│       ├── cd.cnf
+│       └── mkpsxiso_config.xml
 ├── levels
-│   ├── level0.c
-│   └── level0.h
-└── TIM
-
-2 directories, 3 files
+│       ├── level0.c
+│       └── level0.h
+├── Makefile
+├── TEX
+├── thirdparty
+│       └── nugget
+├── TIM
+├── VAG
+└── XA
 ```
 # Incrementing the filename
 
@@ -25,7 +34,7 @@ Use 'Level Number' to increment your levels ; i.e : Setting level number to 1 wi
 │   ├── level1.c
 │   └── level1.h
 ```
-and all the C symbols in the generated files will use this prefix as well.
+and all the C symbols in the generated files will use this suffix as well.
 
 
 # Case of unsaved file
